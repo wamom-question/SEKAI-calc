@@ -1,6 +1,5 @@
 flask
-discord.py
 opencv-python-headless
 easyocr
 pytesseract
-numpy
+numpy>=2.5.5,<3

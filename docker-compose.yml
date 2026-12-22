@@ -2,6 +2,8 @@ services:
   result-calc:
     build: .
     container_name: result-calc
-    env_file:
-      - .env
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
     restart: always
